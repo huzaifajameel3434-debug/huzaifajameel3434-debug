@@ -1,16 +1,17 @@
-## Hi there 👋
+# Saad Jameel — Web Developer
 
-<!--
-**huzaifajameel3434-debug/huzaifajameel3434-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build modern, responsive business and ecommerce websites that are fast, mobile-friendly, and designed to turn visitors into customers.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Responsive business websites
+- Ecommerce websites
+- Landing pages
+- Website redesigns
+
+## Hire me
+
+- **Fiverr:** [mrwebdevvv — Build a responsive business website with a free demo first](https://www.fiverr.com/mrwebdevvv/build-a-modern-responsive-business-website-with-free-demo-first)
+- **Behance:** [Saad Jameel](https://www.behance.net/saadjameel4)
+
+See a free demo first, then decide. Message me on Fiverr to discuss your project.
